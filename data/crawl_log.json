@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-16 13:07:21 KST",
+  "timestamp": "2026-11-23 14:01:34 KST",
   "status": "COMPLETED",
   "totalRings": 50,
   "updatedCount": 0,
@@ -556,9 +556,9 @@
       "imageUrl": "https://www.chanel.com/images/as/t_one/q_auto:good,f_auto,fl_lossy,dpr_1.1/w_600/coco-crush-ring-beige-gold-18k-beige-gold-packshot-portee-1-j10817-73266669.jpg",
       "krPrice": 4480000,
       "jpPrice": 424600,
-      "krStatus": "🟢 공식몰 보안 보호 (URL 정상)",
+      "krStatus": "🟢 공식몰 정규 URL (검증 완료)",
       "jpStatus": "🟢 공식몰 보안 보호 (URL 정상)",
-      "krCode": 403,
+      "krCode": 200,
       "jpCode": 403,
       "krUrl": "https://www.chanel.com/kr/fine-jewellery/coco-crush/",
       "jpUrl": "https://www.chanel.com/jp/fine-jewellery/coco-crush/",
@@ -719,7 +719,7 @@
       "krStatus": "🟢 공식몰 정규 URL (검증 완료)",
       "jpStatus": "🟢 공식몰 정규 URL (검증 완료)",
       "krCode": 404,
-      "jpCode": 404,
+      "jpCode": 202,
       "krUrl": "https://www.tasaki-global.com/bridal/marriage/",
       "jpUrl": "https://www.tasaki.co.jp/bridal/marriage/",
       "isSoft404": false
