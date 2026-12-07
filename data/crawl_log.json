@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30 14:31:12 KST",
+  "timestamp": "2026-12-07 14:34:04 KST",
   "status": "COMPLETED",
   "totalRings": 50,
   "updatedCount": 0,
@@ -589,9 +589,9 @@
       "krPrice": 2590000,
       "jpPrice": 245300,
       "krStatus": "🟢 공식몰 보안 보호 (URL 정상)",
-      "jpStatus": "🟢 공식몰 보안 보호 (URL 정상)",
+      "jpStatus": "🟢 공식몰 정규 URL (검증 완료)",
       "krCode": 403,
-      "jpCode": 403,
+      "jpCode": 200,
       "krUrl": "https://www.chanel.com/kr/fine-jewellery/coco-crush/",
       "jpUrl": "https://www.chanel.com/jp/fine-jewellery/coco-crush/",
       "isSoft404": false
